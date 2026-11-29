@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2287-rearrange-characters-to-make-target-string](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/2287-rearrange-characters-to-make-target-string) |
 | [2593-find-score-of-an-array-after-marking-all-elements](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/2593-find-score-of-an-array-after-marking-all-elements) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+| [3120-count-the-number-of-special-characters-i](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/3120-count-the-number-of-special-characters-i) |
 | [3162-find-the-number-of-good-pairs-i](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/3162-find-the-number-of-good-pairs-i) |
 | [3591-check-if-any-element-has-prime-frequency](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/3591-check-if-any-element-has-prime-frequency) |
 ## Math
@@ -140,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2287-rearrange-characters-to-make-target-string](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/2287-rearrange-characters-to-make-target-string) |
 | [2288-apply-discount-to-prices](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/2288-apply-discount-to-prices) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
+| [3120-count-the-number-of-special-characters-i](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/3120-count-the-number-of-special-characters-i) |
 ## Dynamic Programming
 |  |
 | ------- |
