@@ -136,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0038-count-and-say](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0038-count-and-say) |
 | [0044-wildcard-matching](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0044-wildcard-matching) |
+| [0132-palindrome-partitioning-ii](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0132-palindrome-partitioning-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0387-first-unique-character-in-a-string) |
 | [0434-number-of-segments-in-a-string](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0434-number-of-segments-in-a-string) |
 | [0443-string-compression](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0443-string-compression) |
@@ -149,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0044-wildcard-matching](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0044-wildcard-matching) |
 | [0055-jump-game](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0055-jump-game) |
+| [0132-palindrome-partitioning-ii](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0132-palindrome-partitioning-ii) |
 | [0174-dungeon-game](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0174-dungeon-game) |
 | [0416-partition-equal-subset-sum](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0416-partition-equal-subset-sum) |
 | [3665-twisted-mirror-path-count](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/3665-twisted-mirror-path-count) |
