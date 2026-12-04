@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Enumeration
 |  |
 | ------- |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3566-partition-array-into-two-equal-product-subsets](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/3566-partition-array-into-two-equal-product-subsets) |
 ## Greedy
@@ -43,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0044-wildcard-matching](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0044-wildcard-matching) |
 | [0055-jump-game](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0055-jump-game) |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2600-k-items-with-the-maximum-sum](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/2600-k-items-with-the-maximum-sum) |
 | [3075-maximize-happiness-of-selected-children](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/3075-maximize-happiness-of-selected-children) |
@@ -141,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0434-number-of-segments-in-a-string](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0434-number-of-segments-in-a-string) |
 | [0443-string-compression](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0443-string-compression) |
 | [1189-maximum-number-of-balloons](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/1189-maximum-number-of-balloons) |
+| [2259-remove-digit-from-number-to-maximize-result](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/2287-rearrange-characters-to-make-target-string) |
 | [2288-apply-discount-to-prices](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/2288-apply-discount-to-prices) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
