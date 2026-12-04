@@ -145,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2288-apply-discount-to-prices](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/2288-apply-discount-to-prices) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/3120-count-the-number-of-special-characters-i) |
+| [3884-first-matching-character-from-both-ends](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/3884-first-matching-character-from-both-ends) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -206,4 +207,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0443-string-compression](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0443-string-compression) |
+| [3884-first-matching-character-from-both-ends](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/3884-first-matching-character-from-both-ends) |
 <!---LeetCode Topics End-->
