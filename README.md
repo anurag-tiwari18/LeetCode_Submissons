@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0697-degree-of-an-array](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0697-degree-of-an-array) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0747-largest-number-at-least-twice-of-others) |
+| [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
 | [1352-product-of-the-last-k-numbers](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/1352-product-of-the-last-k-numbers) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [1720-decode-xored-array](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/1720-decode-xored-array) |
@@ -47,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0044-wildcard-matching](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0044-wildcard-matching) |
 | [0055-jump-game](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0055-jump-game) |
+| [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/2567-minimum-score-by-changing-two-elements) |
