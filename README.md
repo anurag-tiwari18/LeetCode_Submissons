@@ -248,4 +248,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/2301-match-substring-after-replacement) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
