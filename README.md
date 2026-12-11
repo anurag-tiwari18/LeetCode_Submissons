@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0697-degree-of-an-array](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0697-degree-of-an-array) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0747-largest-number-at-least-twice-of-others) |
+| [0997-find-the-town-judge](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0997-find-the-town-judge) |
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
 | [1352-product-of-the-last-k-numbers](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/1352-product-of-the-last-k-numbers) |
 | [1436-destination-city](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/1436-destination-city) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0387-first-unique-character-in-a-string) |
 | [0697-degree-of-an-array](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0697-degree-of-an-array) |
+| [0997-find-the-town-judge](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0997-find-the-town-judge) |
 | [1189-maximum-number-of-balloons](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/1189-maximum-number-of-balloons) |
 | [1436-destination-city](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/1436-destination-city) |
 | [1796-second-largest-digit-in-a-string](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/1796-second-largest-digit-in-a-string) |
@@ -254,5 +256,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0997-find-the-town-judge](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0997-find-the-town-judge) |
 | [1791-find-center-of-star-graph](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
