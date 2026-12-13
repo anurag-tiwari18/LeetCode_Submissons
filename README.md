@@ -260,7 +260,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Graph Theory
 |  |
 | ------- |
+| [0547-number-of-provinces](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0547-number-of-provinces) |
 | [0997-find-the-town-judge](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0997-find-the-town-judge) |
 | [1615-maximal-network-rank](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/1615-maximal-network-rank) |
 | [1791-find-center-of-star-graph](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/1791-find-center-of-star-graph) |
+## Depth-First Search
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0547-number-of-provinces) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0547-number-of-provinces) |
+## Union-Find
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0547-number-of-provinces) |
 <!---LeetCode Topics End-->
