@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0055-jump-game](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0055-jump-game) |
 | [0174-dungeon-game](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0174-dungeon-game) |
+| [0200-number-of-islands](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0200-number-of-islands) |
 | [0289-game-of-life](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0289-game-of-life) |
 | [0416-partition-equal-subset-sum](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0416-partition-equal-subset-sum) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -144,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0174-dungeon-game](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0174-dungeon-game) |
+| [0200-number-of-islands](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0200-number-of-islands) |
 | [0289-game-of-life](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0289-game-of-life) |
 | [2643-row-with-maximum-ones](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/2643-row-with-maximum-ones) |
 | [3665-twisted-mirror-path-count](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/3665-twisted-mirror-path-count) |
@@ -267,13 +269,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0547-number-of-provinces) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0547-number-of-provinces) |
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0547-number-of-provinces) |
 <!---LeetCode Topics End-->
