@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0289-game-of-life](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0289-game-of-life) |
 | [0416-partition-equal-subset-sum](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0416-partition-equal-subset-sum) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0695-max-area-of-island](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0695-max-area-of-island) |
 | [0697-degree-of-an-array](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0697-degree-of-an-array) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0747-largest-number-at-least-twice-of-others) |
 | [0997-find-the-town-judge](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0997-find-the-town-judge) |
@@ -147,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0174-dungeon-game](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0174-dungeon-game) |
 | [0200-number-of-islands](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0200-number-of-islands) |
 | [0289-game-of-life](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0289-game-of-life) |
+| [0695-max-area-of-island](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0695-max-area-of-island) |
 | [2643-row-with-maximum-ones](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/2643-row-with-maximum-ones) |
 | [3665-twisted-mirror-path-count](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/3665-twisted-mirror-path-count) |
 ## Simulation
@@ -272,16 +274,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0200-number-of-islands](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0547-number-of-provinces) |
+| [0695-max-area-of-island](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0695-max-area-of-island) |
 | [0841-keys-and-rooms](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0841-keys-and-rooms) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0547-number-of-provinces) |
+| [0695-max-area-of-island](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0695-max-area-of-island) |
 | [0841-keys-and-rooms](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0841-keys-and-rooms) |
 ## Union-Find
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0547-number-of-provinces) |
+| [0695-max-area-of-island](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0695-max-area-of-island) |
 <!---LeetCode Topics End-->
