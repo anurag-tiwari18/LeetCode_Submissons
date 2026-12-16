@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0200-number-of-islands) |
 | [0289-game-of-life](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0289-game-of-life) |
 | [0416-partition-equal-subset-sum](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0416-partition-equal-subset-sum) |
+| [0419-battleships-in-a-board](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0419-battleships-in-a-board) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0695-max-area-of-island](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0695-max-area-of-island) |
 | [0697-degree-of-an-array](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0697-degree-of-an-array) |
@@ -149,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0174-dungeon-game](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0174-dungeon-game) |
 | [0200-number-of-islands](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0200-number-of-islands) |
 | [0289-game-of-life](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0289-game-of-life) |
+| [0419-battleships-in-a-board](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0419-battleships-in-a-board) |
 | [0695-max-area-of-island](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0695-max-area-of-island) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/1091-shortest-path-in-binary-matrix) |
 | [2643-row-with-maximum-ones](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/2643-row-with-maximum-ones) |
@@ -275,6 +277,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0200-number-of-islands) |
+| [0419-battleships-in-a-board](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0419-battleships-in-a-board) |
 | [0547-number-of-provinces](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0547-number-of-provinces) |
 | [0695-max-area-of-island](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0695-max-area-of-island) |
 | [0841-keys-and-rooms](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0841-keys-and-rooms) |
