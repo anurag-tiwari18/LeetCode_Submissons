@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0416-partition-equal-subset-sum](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0416-partition-equal-subset-sum) |
 | [0419-battleships-in-a-board](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0419-battleships-in-a-board) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0542-01-matrix](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0542-01-matrix) |
 | [0695-max-area-of-island](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0695-max-area-of-island) |
 | [0697-degree-of-an-array](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0697-degree-of-an-array) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0747-largest-number-at-least-twice-of-others) |
@@ -151,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0200-number-of-islands](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0200-number-of-islands) |
 | [0289-game-of-life](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0289-game-of-life) |
 | [0419-battleships-in-a-board](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0419-battleships-in-a-board) |
+| [0542-01-matrix](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0542-01-matrix) |
 | [0695-max-area-of-island](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0695-max-area-of-island) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/1091-shortest-path-in-binary-matrix) |
 | [2643-row-with-maximum-ones](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/2643-row-with-maximum-ones) |
@@ -201,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0132-palindrome-partitioning-ii](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0132-palindrome-partitioning-ii) |
 | [0174-dungeon-game](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0174-dungeon-game) |
 | [0416-partition-equal-subset-sum](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0416-partition-equal-subset-sum) |
+| [0542-01-matrix](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0542-01-matrix) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 | [3665-twisted-mirror-path-count](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/3665-twisted-mirror-path-count) |
@@ -287,6 +290,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0200-number-of-islands) |
+| [0542-01-matrix](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0547-number-of-provinces) |
 | [0684-redundant-connection](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0695-max-area-of-island) |
