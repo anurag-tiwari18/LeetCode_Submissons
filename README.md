@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1436-destination-city](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/1436-destination-city) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [1720-decode-xored-array](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/1720-decode-xored-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1991-find-the-middle-index-in-array](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/1991-find-the-middle-index-in-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/2221-find-triangular-sum-of-an-array) |
@@ -186,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1189-maximum-number-of-balloons](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/1189-maximum-number-of-balloons) |
 | [1436-destination-city](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/1436-destination-city) |
 | [1796-second-largest-digit-in-a-string](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/1796-second-largest-digit-in-a-string) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/2287-rearrange-characters-to-make-target-string) |
@@ -263,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0443-string-compression](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0443-string-compression) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/3884-first-matching-character-from-both-ends) |
 ## String Matching
 |  |
