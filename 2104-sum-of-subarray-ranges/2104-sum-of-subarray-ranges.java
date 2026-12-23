@@ -18,6 +18,7 @@ class Solution {
 
 
         //optimal
+        //Sum of subArray maximum - sum of subArray minimums
         int[] NSR = getNSR(nums);
         int[] NGR = getNGR(nums);
         int[] NSL = getNSL(nums);
