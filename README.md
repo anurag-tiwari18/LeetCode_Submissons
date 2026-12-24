@@ -118,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1352-product-of-the-last-k-numbers](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/1352-product-of-the-last-k-numbers) |
 | [1518-water-bottles](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/1518-water-bottles) |
 | [2221-find-triangular-sum-of-an-array](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/2221-find-triangular-sum-of-an-array) |
+| [2485-find-the-pivot-integer](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/2485-find-the-pivot-integer) |
 | [2600-k-items-with-the-maximum-sum](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/2600-k-items-with-the-maximum-sum) |
 | [3100-water-bottles-ii](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/3100-water-bottles-ii) |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/3304-find-the-k-th-character-in-string-game-i) |
@@ -258,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1991-find-the-middle-index-in-array](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/1991-find-the-middle-index-in-array) |
 | [2256-minimum-average-difference](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/2256-minimum-average-difference) |
 | [2270-number-of-ways-to-split-array](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/2270-number-of-ways-to-split-array) |
+| [2485-find-the-pivot-integer](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/2485-find-the-pivot-integer) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
