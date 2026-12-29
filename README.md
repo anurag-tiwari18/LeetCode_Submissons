@@ -196,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2259-remove-digit-from-number-to-maximize-result](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/2259-remove-digit-from-number-to-maximize-result) |
 | [2287-rearrange-characters-to-make-target-string](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/2287-rearrange-characters-to-make-target-string) |
 | [2288-apply-discount-to-prices](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/2288-apply-discount-to-prices) |
+| [2299-strong-password-checker-ii](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/2299-strong-password-checker-ii) |
 | [2301-match-substring-after-replacement](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/2301-match-substring-after-replacement) |
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
