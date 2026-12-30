@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0695-max-area-of-island) |
 | [0697-degree-of-an-array](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0697-degree-of-an-array) |
 | [0747-largest-number-at-least-twice-of-others](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0747-largest-number-at-least-twice-of-others) |
+| [0944-delete-columns-to-make-sorted](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0944-delete-columns-to-make-sorted) |
 | [0997-find-the-town-judge](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0997-find-the-town-judge) |
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/1091-shortest-path-in-binary-matrix) |
@@ -197,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0434-number-of-segments-in-a-string](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0434-number-of-segments-in-a-string) |
 | [0443-string-compression](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0443-string-compression) |
 | [0884-uncommon-words-from-two-sentences](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0884-uncommon-words-from-two-sentences) |
+| [0944-delete-columns-to-make-sorted](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0944-delete-columns-to-make-sorted) |
 | [1189-maximum-number-of-balloons](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/1189-maximum-number-of-balloons) |
 | [1436-destination-city](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/1436-destination-city) |
 | [1796-second-largest-digit-in-a-string](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/1796-second-largest-digit-in-a-string) |
@@ -332,4 +334,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/2104-sum-of-subarray-ranges) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0944-delete-columns-to-make-sorted](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0944-delete-columns-to-make-sorted) |
 <!---LeetCode Topics End-->
