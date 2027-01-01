@@ -4,10 +4,10 @@ class Solution {
         List<String> ans = new ArrayList<>();
         for (int i = 0; i < target.length(); i++) {
             sb.append('a');
-            if (sb.charAt(i) == target.charAt(i)) {
-                ans.add(sb.toString());
-                continue;
-            } else {
+            // if (sb.charAt(i) == target.charAt(i)) {
+            //     ans.add(sb.toString());
+            //     continue;
+            // } else {
                 ans.add(sb.toString());
                 char ch = sb.charAt(i);
                 while (sb.charAt(i) != target.charAt(i)) {
@@ -16,7 +16,7 @@ class Solution {
                     sb.append(ch);
                     ans.add(sb.toString());
                 }
-            }
+            // }
         }
         return ans;
     }
