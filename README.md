@@ -186,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0278-first-bad-version) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2554-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/2554-maximum-number-of-integers-to-choose-from-a-range-i) |
 ## String
@@ -338,4 +339,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0944-delete-columns-to-make-sorted](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0944-delete-columns-to-make-sorted) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
