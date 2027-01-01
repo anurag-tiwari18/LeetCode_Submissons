@@ -184,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2593-find-score-of-an-array-after-marking-all-elements](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/2593-find-score-of-an-array-after-marking-all-elements) |
 | [3100-water-bottles-ii](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/3100-water-bottles-ii) |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/3304-find-the-k-th-character-in-string-game-i) |
+| [3324-find-the-sequence-of-strings-appeared-on-the-screen](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/3324-find-the-sequence-of-strings-appeared-on-the-screen) |
 | [3360-stone-removal-game](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/3360-stone-removal-game) |
 | [3379-transformed-array](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/3379-transformed-array) |
 | [3894-traffic-signal-color](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/3894-traffic-signal-color) |
@@ -220,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2900-longest-unequal-adjacent-groups-subsequence-i](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/2900-longest-unequal-adjacent-groups-subsequence-i) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3120-count-the-number-of-special-characters-i](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/3120-count-the-number-of-special-characters-i) |
+| [3324-find-the-sequence-of-strings-appeared-on-the-screen](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/3324-find-the-sequence-of-strings-appeared-on-the-screen) |
 | [3330-find-the-original-typed-string-i](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/3330-find-the-original-typed-string-i) |
 | [3884-first-matching-character-from-both-ends](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/3884-first-matching-character-from-both-ends) |
 | [3894-traffic-signal-color](https://github.com/anurag-tiwari18/LeetCode_Submissons/tree/master/3894-traffic-signal-color) |
